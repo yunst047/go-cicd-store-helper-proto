@@ -1,0 +1,7 @@
+/gofastlane
+*.ipa
+*.xcarchive
+*.aab
+*.apk
+*.p8
+service-account*.json
